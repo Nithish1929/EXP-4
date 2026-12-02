@@ -1,6 +1,6 @@
 # EXPERIMENT NO. 4 – HALF WAVE AND FULL WAVE BRIDGE RECTIFIERS
 
-| Name: NITHISH.S | | Reg. No.: 26018345  | |
+| Name: NITHISH.S | | Reg. No.: 26018345 | |
 |---|---|---|---|
 | Date: 02/12/2026 | | Batch / Section: 26ODJ150 | |
 
